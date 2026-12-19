@@ -180,6 +180,12 @@ test('each bingo landing page aims at its search and presets the generator', () 
     '/baby-shower-bingo-cards/': [/baby shower bingo/i, 'baby-shower'],
     '/classroom-bingo-cards/': [/sight word bingo|classroom bingo/i, 'sight-words'],
     '/90-ball-bingo-tickets/': [/90.ball bingo tickets/i, '90'],
+    '/bridal-shower-bingo-cards/': [/bridal shower bingo/i, 'bridal-shower'],
+    '/birthday-bingo-cards/': [/birthday bingo/i, 'birthday'],
+    '/road-trip-bingo-cards/': [/road trip bingo/i, 'road-trip'],
+    '/valentines-bingo-cards/': [/valentine’s day bingo/i, 'valentines'],
+    '/st-patricks-day-bingo-cards/': [/st\. patrick’s day bingo/i, 'st-patricks'],
+    '/easter-bingo-cards/': [/easter bingo/i, 'easter'],
   };
   for (const [route, [query, preset]] of Object.entries(expect)) {
     const html = byRoute[route];
